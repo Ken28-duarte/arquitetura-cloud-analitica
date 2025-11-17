@@ -1,0 +1,1 @@
+Guia passo a passo para implementação da Arquitetura Cloud Analítica (Make + Colab + Flowise + Power BI).
