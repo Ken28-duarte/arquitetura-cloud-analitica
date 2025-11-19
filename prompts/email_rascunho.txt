@@ -1,0 +1,8 @@
+﻿Assunto: Relatório Semanal - {project} - Semana {week}
+
+Prezados,
+
+Segue anexo o relatório preliminar gerado automaticamente.
+
+Atenciosamente,
+{analista}

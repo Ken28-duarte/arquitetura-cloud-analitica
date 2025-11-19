@@ -1,10 +1,6 @@
-# Arquitetura Cloud Analítica
-
-Este repositório contém exemplos de automação e análise técnica em nuvem.
-
-## Estrutura
-- notebooks/: Google Colab e Jupyter exemplos
-- scripts/: ETL e integração APIs
-- prompts/: templates IA (Claude, Mistral, GPT)
-- knime_workflows/: fluxos KNIME
-- docs/: documentação técnica e instruções
+﻿README - Starter repo para automação de curva-S e análises.
+Instruções rápidas:
+1) criar venv: python -m venv .venv
+2) ativar (Windows PowerShell): .\.venv\Scripts\Activate.ps1
+3) pip install -r requirements.txt
+4) testar: python scripts/ingest_data.py <arquivo> ; python scripts/process_weekly.py
